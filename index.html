@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Tracker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 100;
+            padding: 100;
+            background-color: #8b707f;
+        }
+        table {
+            border-collapse: collapse;
+            width: 90%;
+            margin: 150;
+        }
+        td {
+            padding: 10px;
+            vertical-align: top;
+        }
+        fieldset {
+            border: 1px solid #000000;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 5px;
+            margin-bottom: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #e475b2;
+            color: rgb(7, 2, 2);
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #c48de4;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <td colspan="2" style="background-color: #eb6d8c; text-align: center; padding: 20px;">
+            <h1>Welcome to Your Fitness Tracker</h1>
+            <p>Track your diet and exercise for a healthier you!</p>
+        </td>
+    </tr>
+    
+    <tr>
+        <td style="width: 50%;">
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Personal Info</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" required>
+                    
+                    <label for="gender">Gender:</label>
+                    <select id="gender" name="gender">
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+                    
+                    <label for="weight">Current Weight (kg):</label>
+                    <input type="number" id="weight" name="weight" step="0.1" required>
+                    
+                    <label for="height">Height (cm):</label>
+                    <input type="number" id="height" name="height" required>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Diet Tracking</legend>
+                    <label for="meal">Meal Type:</label>
+                    <select id="meal" name="meal">
+                        <option value="breakfast">Breakfast</option>
+                        <option value="lunch">Lunch</option>
+                        <option value="dinner">Dinner</option>
+                        <option value="snack">Snack</option>
+                    </select>
+                    
+                    <label for="food">Food Item:</label>
+                    <input type="text" id="food" name="food" required>
+                    
+                    <label for="calories">Calories:</label>
+                    <input type="number" id="calories" name="calories" required>
+                    
+                    <label for="notes">Notes:</label>
+                    <textarea id="notes" name="notes" rows="3"></textarea>
+                    
+                    <button type="submit">Add Meal</button>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Exercise Tracking</legend>
+                    <label for="exercise">Exercise Type:</label>
+                    <select id="exercise" name="exercise">
+                        <option value="cardio">Cardio</option>
+                        <option value="strength">Strength Training</option>
+                        <option value="flexibility">Flexibility</option>
+                        <option value="sports">Sports</option>
+                    </select>
+                    
+                    <label for="duration">Duration (minutes):</label>
+                    <input type="number" id="duration" name="duration" required>
+                    
+                    <label for="intensity">Intensity:</label>
+                    <select id="intensity" name="intensity">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                    
+                    <label for="exercise_notes">Notes:</label>
+                    <textarea id="exercise_notes" name="exercise_notes" rows="3"></textarea>
+                    
+                    <button type="submit">Log Exercise</button>
+                </fieldset>
+            </form>
+        </td>
+        
+        <td style="width: 50%;">
+            <h2>Multimedia Section</h2>
+            <iframe width="410" height="300" src="https://www.youtube.com/embed/-Feo1NzvjmI?si=CjyDV6MS2xL-jivI" ></iframe>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>
